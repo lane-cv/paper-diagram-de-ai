@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#333333"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6E6E6E"/></marker></defs>
+<rect x="0" y="0" width="1200" height="440" fill="#FFFFFF"/>
+<text x="30" y="44" font-family="'Times New Roman', 'STIX Two Text', 'Latin Modern Roman', Times, serif" font-size="14" fill="#333333" text-anchor="start" font-weight="bold">Input tokens</text>
+<text x="180" y="44" font-family="'Times New Roman', 'STIX Two Text', 'Latin Modern Roman', Times, serif" font-size="14" fill="#333333" text-anchor="start" font-weight="bold">Encoder</text>
+<text x="488" y="44" font-family="'Times New Roman', 'STIX Two Text', 'Latin Modern Roman', Times, serif" font-size="14" fill="#333333" text-anchor="start" font-weight="bold">Token states  &amp;  weights</text>
+<text x="690" y="44" font-family="'Times New Roman', 'STIX Two Text', 'Latin Modern Roman', Times, serif" font-size="14" fill="#333333" text-anchor="start" font-weight="bold">Pooled</text>
+<text x="780" y="44" font-family="'Times New Roman', 'STIX Two Text', 'Latin Modern Roman', Times, serif" font-size="14" fill="#333333" text-anchor="start" font-weight="bold">Classifier</text>
+<text x="900" y="44" font-family="'Times New Roman', 'STIX Two Text', 'Latin Modern Roman', Times, serif" font-size="14" fill="#333333" text-anchor="start" font-weight="bold">Prediction</text>
+<text x="96" y="132" font-family="'Times New Roman', 'STIX Two Text', 'Latin Modern Roman', Times, serif" font-size="13" fill="#333333" text-anchor="end" font-weight="normal" font-style="italic">the</text>
+<rect x="102" y="120" width="16" height="16" fill="#EDEDED" stroke="#9A9A9A"/>
+<text x="96" y="162" font-family="'Times New Roman', 'STIX Two Text', 'Latin Modern Roman', Times, serif" font-size="13" fill="#333333" text-anchor="end" font-weight="normal" font-style="italic">movie</text>
+<rect x="102" y="150" width="16" height="16" fill="#EDEDED" stroke="#9A9A9A"/>
+<text x="96" y="192" font-family="'Times New Roman', 'STIX Two Text', 'Latin Modern Roman', Times, serif" font-size="13" fill="#333333" text-anchor="end" font-weight="normal" font-style="italic">was</text>
+<rect x="102" y="180" width="16" height="16" fill="#EDEDED" stroke="#9A9A9A"/>
+<text x="96" y="222" font-family="'Times New Roman', 'STIX Two Text', 'Latin Modern Roman', Times, serif" font-size="13" fill="#333333" text-anchor="end" font-weight="normal" font-style="italic">surprisingly</text>
+<rect x="102" y="210" width="16" height="16" fill="#EDEDED" stroke="#9A9A9A"/>
+<text x="96" y="252" font-family="'Times New Roman', 'STIX Two Text', 'Latin Modern Roman', Times, serif" font-size="13" fill="#333333" text-anchor="end" font-weight="normal" font-style="italic">good</text>
+<rect x="102" y="240" width="16" height="16" fill="#EDEDED" stroke="#9A9A9A"/>
+<line x1="128" y1="188" x2="168" y2="188" stroke="#333333" stroke-width="1.4" marker-end="url(#arr)"/>
+<polygon points="180,120 192,105 192,265 180,280" fill="#D9D9D9" stroke="#9A9A9A" stroke-width="1"/>
+<text x="186" y="298" font-family="'Times New Roman', 'STIX Two Text', 'Latin Modern Roman', Times, serif" font-size="10" fill="#6E6E6E" text-anchor="middle" font-weight="normal">1</text>
+<polygon points="202,120 214,105 214,265 202,280" fill="#D9D9D9" stroke="#9A9A9A" stroke-width="1"/>
+<text x="208" y="298" font-family="'Times New Roman', 'STIX Two Text', 'Latin Modern Roman', Times, serif" font-size="10" fill="#6E6E6E" text-anchor="middle" font-weight="normal">2</text>
+<polygon points="224,120 236,105 236,265 224,280" fill="#D9D9D9" stroke="#9A9A9A" stroke-width="1"/>
+<text x="230" y="298" font-family="'Times New Roman', 'STIX Two Text', 'Latin Modern Roman', Times, serif" font-size="10" fill="#6E6E6E" text-anchor="middle" font-weight="normal">3</text>
+<polygon points="246,120 258,105 258,265 246,280" fill="#D9D9D9" stroke="#9A9A9A" stroke-width="1"/>
+<text x="252" y="298" font-family="'Times New Roman', 'STIX Two Text', 'Latin Modern Roman', Times, serif" font-size="10" fill="#6E6E6E" text-anchor="middle" font-weight="normal">4</text>
+<polygon points="268,120 280,105 280,265 268,280" fill="#D9D9D9" stroke="#9A9A9A" stroke-width="1"/>
+<text x="274" y="298" font-family="'Times New Roman', 'STIX Two Text', 'Latin Modern Roman', Times, serif" font-size="10" fill="#6E6E6E" text-anchor="middle" font-weight="normal">5</text>
+<polygon points="290,120 302,105 302,265 290,280" fill="#D9D9D9" stroke="#9A9A9A" stroke-width="1"/>
+<text x="296" y="298" font-family="'Times New Roman', 'STIX Two Text', 'Latin Modern Roman', Times, serif" font-size="10" fill="#6E6E6E" text-anchor="middle" font-weight="normal">6</text>
+<polygon points="312,120 324,105 324,265 312,280" fill="#D9D9D9" stroke="#9A9A9A" stroke-width="1"/>
+<text x="318" y="298" font-family="'Times New Roman', 'STIX Two Text', 'Latin Modern Roman', Times, serif" font-size="10" fill="#6E6E6E" text-anchor="middle" font-weight="normal">7</text>
+<polygon points="334,120 346,105 346,265 334,280" fill="#D9D9D9" stroke="#9A9A9A" stroke-width="1"/>
+<text x="340" y="298" font-family="'Times New Roman', 'STIX Two Text', 'Latin Modern Roman', Times, serif" font-size="10" fill="#6E6E6E" text-anchor="middle" font-weight="normal">8</text>
+<polygon points="356,120 368,105 368,265 356,280" fill="#3D5A80" stroke="#2C4361" stroke-width="1"/>
+<text x="362" y="298" font-family="'Times New Roman', 'STIX Two Text', 'Latin Modern Roman', Times, serif" font-size="10" fill="#3D5A80" text-anchor="middle" font-weight="normal">9</text>
+<polygon points="378,120 390,105 390,265 378,280" fill="#3D5A80" stroke="#2C4361" stroke-width="1"/>
+<text x="384" y="298" font-family="'Times New Roman', 'STIX Two Text', 'Latin Modern Roman', Times, serif" font-size="10" fill="#3D5A80" text-anchor="middle" font-weight="normal">10</text>
+<polygon points="400,120 412,105 412,265 400,280" fill="#3D5A80" stroke="#2C4361" stroke-width="1"/>
+<text x="406" y="298" font-family="'Times New Roman', 'STIX Two Text', 'Latin Modern Roman', Times, serif" font-size="10" fill="#3D5A80" text-anchor="middle" font-weight="normal">11</text>
+<polygon points="422,120 434,105 434,265 422,280" fill="#3D5A80" stroke="#2C4361" stroke-width="1"/>
+<text x="428" y="298" font-family="'Times New Roman', 'STIX Two Text', 'Latin Modern Roman', Times, serif" font-size="10" fill="#3D5A80" text-anchor="middle" font-weight="normal">12</text>
+<path d="M180,92 v-5 h166 v5" fill="none" stroke="#9A9A9A"/>
+<text x="263" y="80" font-family="'Times New Roman', 'STIX Two Text', 'Latin Modern Roman', Times, serif" font-size="12" fill="#6E6E6E" text-anchor="middle" font-weight="normal">layers 1–8 · frozen</text>
+<path d="M356,92 v-5 h78 v5" fill="none" stroke="#3D5A80"/>
+<text x="395" y="80" font-family="'Times New Roman', 'STIX Two Text', 'Latin Modern Roman', Times, serif" font-size="12" fill="#3D5A80" text-anchor="middle" font-weight="normal">9–12 · tuned</text>
+<line x1="446" y1="188" x2="482" y2="188" stroke="#333333" stroke-width="1.4" marker-end="url(#arr)"/>
+<text x="490" y="108" font-family="'Times New Roman', 'STIX Two Text', 'Latin Modern Roman', Times, serif" font-size="15" fill="#333333" text-anchor="start"><tspan font-style="italic">h</tspan><tspan dy="4" font-style="italic" font-size="10.2">i</tspan></text>
+<text x="572" y="108" font-family="'Times New Roman', 'STIX Two Text', 'Latin Modern Roman', Times, serif" font-size="15" fill="#A8772A" text-anchor="start"><tspan font-style="italic">a</tspan><tspan dy="4" font-style="italic" font-size="10.2">i</tspan></text>
+<rect x="490" y="120" width="11" height="16" fill="#EDEDED" stroke="#9A9A9A" stroke-width="0.8"/>
+<rect x="501" y="120" width="11" height="16" fill="#EDEDED" stroke="#9A9A9A" stroke-width="0.8"/>
+<rect x="512" y="120" width="11" height="16" fill="#EDEDED" stroke="#9A9A9A" stroke-width="0.8"/>
+<rect x="523" y="120" width="11" height="16" fill="#EDEDED" stroke="#9A9A9A" stroke-width="0.8"/>
+<rect x="534" y="120" width="11" height="16" fill="#EDEDED" stroke="#9A9A9A" stroke-width="0.8"/>
+<rect x="545" y="120" width="11" height="16" fill="#EDEDED" stroke="#9A9A9A" stroke-width="0.8"/>
+<rect x="572" y="124" width="4" height="9" fill="#D9A441"/>
+<path d="M630,128 C660,128 670,188 700,188" fill="none" stroke="#D9A441" stroke-width="1.16" stroke-opacity="0.9"/>
+<rect x="490" y="150" width="11" height="16" fill="#EDEDED" stroke="#9A9A9A" stroke-width="0.8"/>
+<rect x="501" y="150" width="11" height="16" fill="#EDEDED" stroke="#9A9A9A" stroke-width="0.8"/>
+<rect x="512" y="150" width="11" height="16" fill="#EDEDED" stroke="#9A9A9A" stroke-width="0.8"/>
+<rect x="523" y="150" width="11" height="16" fill="#EDEDED" stroke="#9A9A9A" stroke-width="0.8"/>
+<rect x="534" y="150" width="11" height="16" fill="#EDEDED" stroke="#9A9A9A" stroke-width="0.8"/>
+<rect x="545" y="150" width="11" height="16" fill="#EDEDED" stroke="#9A9A9A" stroke-width="0.8"/>
+<rect x="572" y="154" width="14" height="9" fill="#D9A441"/>
+<path d="M630,158 C660,158 670,188 700,188" fill="none" stroke="#D9A441" stroke-width="2.06" stroke-opacity="0.9"/>
+<rect x="490" y="180" width="11" height="16" fill="#EDEDED" stroke="#9A9A9A" stroke-width="0.8"/>
+<rect x="501" y="180" width="11" height="16" fill="#EDEDED" stroke="#9A9A9A" stroke-width="0.8"/>
+<rect x="512" y="180" width="11" height="16" fill="#EDEDED" stroke="#9A9A9A" stroke-width="0.8"/>
+<rect x="523" y="180" width="11" height="16" fill="#EDEDED" stroke="#9A9A9A" stroke-width="0.8"/>
+<rect x="534" y="180" width="11" height="16" fill="#EDEDED" stroke="#9A9A9A" stroke-width="0.8"/>
+<rect x="545" y="180" width="11" height="16" fill="#EDEDED" stroke="#9A9A9A" stroke-width="0.8"/>
+<rect x="572" y="184" width="5" height="9" fill="#D9A441"/>
+<path d="M630,188 C660,188 670,188 700,188" fill="none" stroke="#D9A441" stroke-width="1.25" stroke-opacity="0.9"/>
+<rect x="490" y="210" width="11" height="16" fill="#EDEDED" stroke="#9A9A9A" stroke-width="0.8"/>
+<rect x="501" y="210" width="11" height="16" fill="#EDEDED" stroke="#9A9A9A" stroke-width="0.8"/>
+<rect x="512" y="210" width="11" height="16" fill="#EDEDED" stroke="#9A9A9A" stroke-width="0.8"/>
+<rect x="523" y="210" width="11" height="16" fill="#EDEDED" stroke="#9A9A9A" stroke-width="0.8"/>
+<rect x="534" y="210" width="11" height="16" fill="#EDEDED" stroke="#9A9A9A" stroke-width="0.8"/>
+<rect x="545" y="210" width="11" height="16" fill="#EDEDED" stroke="#9A9A9A" stroke-width="0.8"/>
+<rect x="572" y="214" width="47" height="9" fill="#D9A441"/>
+<path d="M630,218 C660,218 670,188 700,188" fill="none" stroke="#D9A441" stroke-width="5.03" stroke-opacity="0.9"/>
+<rect x="490" y="240" width="11" height="16" fill="#EDEDED" stroke="#9A9A9A" stroke-width="0.8"/>
+<rect x="501" y="240" width="11" height="16" fill="#EDEDED" stroke="#9A9A9A" stroke-width="0.8"/>
+<rect x="512" y="240" width="11" height="16" fill="#EDEDED" stroke="#9A9A9A" stroke-width="0.8"/>
+<rect x="523" y="240" width="11" height="16" fill="#EDEDED" stroke="#9A9A9A" stroke-width="0.8"/>
+<rect x="534" y="240" width="11" height="16" fill="#EDEDED" stroke="#9A9A9A" stroke-width="0.8"/>
+<rect x="545" y="240" width="11" height="16" fill="#EDEDED" stroke="#9A9A9A" stroke-width="0.8"/>
+<rect x="572" y="244" width="30" height="9" fill="#D9A441"/>
+<path d="M630,248 C660,248 670,188 700,188" fill="none" stroke="#D9A441" stroke-width="3.5" stroke-opacity="0.9"/>
+<rect x="702" y="140" width="16" height="16" fill="#F3DDB0" stroke="#A8772A" stroke-width="0.8"/>
+<rect x="702" y="156" width="16" height="16" fill="#F3DDB0" stroke="#A8772A" stroke-width="0.8"/>
+<rect x="702" y="172" width="16" height="16" fill="#F3DDB0" stroke="#A8772A" stroke-width="0.8"/>
+<rect x="702" y="188" width="16" height="16" fill="#F3DDB0" stroke="#A8772A" stroke-width="0.8"/>
+<rect x="702" y="204" width="16" height="16" fill="#F3DDB0" stroke="#A8772A" stroke-width="0.8"/>
+<rect x="702" y="220" width="16" height="16" fill="#F3DDB0" stroke="#A8772A" stroke-width="0.8"/>
+<text x="710" y="258" font-family="'Times New Roman', 'STIX Two Text', 'Latin Modern Roman', Times, serif" font-size="16" fill="#333333" text-anchor="middle"><tspan font-style="italic">z</tspan></text>
+<text x="640" y="300" font-family="'Times New Roman', 'STIX Two Text', 'Latin Modern Roman', Times, serif" font-size="15" fill="#333333" text-anchor="start"><tspan font-style="italic">z</tspan><tspan> = Σ</tspan><tspan dy="4" font-style="italic" font-size="10.2">i</tspan><tspan dy="-4" font-style="italic"> a</tspan><tspan dy="4" font-style="italic" font-size="10.2">i</tspan><tspan dy="-4" font-style="italic"> h</tspan><tspan dy="4" font-style="italic" font-size="10.2">i</tspan></text>
+<line x1="726" y1="188" x2="772" y2="188" stroke="#333333" stroke-width="1.4" marker-end="url(#arr)"/>
+<polygon points="782,146 836,168 836,208 782,230" fill="#3D5A80" stroke="#2C4361"/>
+<text x="809" y="252" font-family="'Times New Roman', 'STIX Two Text', 'Latin Modern Roman', Times, serif" font-size="12" fill="#3D5A80" text-anchor="middle" font-weight="normal">MLP</text>
+<line x1="842" y1="188" x2="892" y2="188" stroke="#333333" stroke-width="1.4" marker-end="url(#arr)"/>
+<rect x="902" y="162" width="136.5" height="16" fill="#6E6E6E"/>
+<text x="1046.5" y="175" font-family="'Times New Roman', 'STIX Two Text', 'Latin Modern Roman', Times, serif" font-size="13" fill="#333333" text-anchor="start" font-weight="normal">positive  0.91</text>
+<rect x="902" y="196" width="13.5" height="16" fill="#6E6E6E"/>
+<text x="923.5" y="209" font-family="'Times New Roman', 'STIX Two Text', 'Latin Modern Roman', Times, serif" font-size="13" fill="#333333" text-anchor="start" font-weight="normal">negative  0.09</text>
+<text x="1100" y="300" font-family="'Times New Roman', 'STIX Two Text', 'Latin Modern Roman', Times, serif" font-size="20" fill="#333333" text-anchor="middle"><tspan>ℒ</tspan><tspan dy="4" font-size="13.6">CE</tspan></text>
+<line x1="980" y1="222" x2="1088" y2="284" stroke="#6E6E6E" stroke-width="1.1" stroke-dasharray="4 3" marker-end="url(#arrg)"/>
+<path d="M1100,312 V352 H395 V314" fill="none" stroke="#6E6E6E" stroke-width="1.1" stroke-dasharray="4 3" marker-end="url(#arrg)"/>
+<path d="M809,352 V266" fill="none" stroke="#6E6E6E" stroke-width="1.1" stroke-dasharray="4 3" marker-end="url(#arrg)"/>
+<path d="M572,352 V262" fill="none" stroke="#6E6E6E" stroke-width="1.1" stroke-dasharray="4 3" marker-end="url(#arrg)"/>
+<text x="748" y="370" font-family="'Times New Roman', 'STIX Two Text', 'Latin Modern Roman', Times, serif" font-size="12" fill="#6E6E6E" text-anchor="middle" font-weight="normal">gradient flow: tuned layers, attention scorer, MLP</text>
+<rect x="30" y="402" width="12" height="12" fill="#D9D9D9" stroke="#9A9A9A"/>
+<text x="48" y="412" font-family="'Times New Roman', 'STIX Two Text', 'Latin Modern Roman', Times, serif" font-size="12" fill="#6E6E6E" text-anchor="start" font-weight="normal">frozen</text>
+<rect x="102" y="402" width="12" height="12" fill="#3D5A80" stroke="#2C4361"/>
+<text x="120" y="412" font-family="'Times New Roman', 'STIX Two Text', 'Latin Modern Roman', Times, serif" font-size="12" fill="#6E6E6E" text-anchor="start" font-weight="normal">fine-tuned</text>
+<rect x="202" y="402" width="12" height="12" fill="#D9A441" stroke="#A8772A"/>
+<text x="220" y="412" font-family="'Times New Roman', 'STIX Two Text', 'Latin Modern Roman', Times, serif" font-size="12" fill="#6E6E6E" text-anchor="start" font-weight="normal">attention weight</text>
+<line x1="344" y1="408" x2="368" y2="408" stroke="#6E6E6E" stroke-dasharray="4 3"/>
+<text x="374" y="412" font-family="'Times New Roman', 'STIX Two Text', 'Latin Modern Roman', Times, serif" font-size="12" fill="#6E6E6E" text-anchor="start" font-weight="normal">training only</text>
+</svg>

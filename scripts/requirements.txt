@@ -1,0 +1,5 @@
+pillow>=8.0
+# optional: audit .pptx files
+python-pptx>=0.6
+# optional: run the squint test directly on .svg files (needs the cairo system library)
+# cairosvg>=2.5
